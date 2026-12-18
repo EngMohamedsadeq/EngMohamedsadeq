@@ -61,6 +61,8 @@ A selection of applications and platforms I have worked on, including ongoing de
 
 ## GitHub activity
 
+The cards summarize public repository data. My GitHub contribution graph below reflects broader activity, including private contributions when visible.
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EngMohamedsadeq&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;hide_rank=true" />
