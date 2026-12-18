@@ -1,24 +1,20 @@
-<div align="center">
+<p align="center">
+  <img src="./banner.svg" alt="SOFT ONE — Mohammed Sadeq. | Software Engineer | Mobile &amp; Backend Developer | Building cross-platform mobile applications, reliable backend systems, and practical business platforms." width="960" />
+</p>
 
-# Mohammed Sadeq
-
-**Software Engineer · Mobile & Backend Developer**
-
-Building cross-platform mobile applications, reliable backend systems, and practical business platforms.
-
-[![Website](https://img.shields.io/badge/Website-softone.cc-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://softone.cc)
-[![GitHub](https://img.shields.io/badge/GitHub-EngMohamedsadeq-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/EngMohamedsadeq)
-[![Repositories](https://img.shields.io/badge/Explore-Repositories-475569?style=flat-square&logo=git&logoColor=white)](https://github.com/EngMohamedsadeq?tab=repositories)
-
-</div>
+<p align="center">
+  <a href="https://softone.cc"><img src="https://img.shields.io/badge/Website-171717?style=flat-square&amp;logo=googlechrome&amp;logoColor=F5BA57" alt="Website" /></a>
+  <a href="https://github.com/EngMohamedsadeq"><img src="https://img.shields.io/badge/GitHub-171717?style=flat-square&amp;logo=github&amp;logoColor=F5BA57" alt="GitHub" /></a>
+  <a href="https://github.com/EngMohamedsadeq?tab=repositories"><img src="https://img.shields.io/badge/Repositories-171717?style=flat-square&amp;logo=git&amp;logoColor=F5BA57" alt="Repositories" /></a>
+</p>
 
 ## About me
 
 I'm a software engineer specializing in mobile applications, backend systems, and business platforms under the **Soft One** brand. I develop software solutions for financial and accounting workflows, e-commerce, and other business needs, with a focus on maintainable architecture, reliable integrations, performance, and user experience.
 
-## Areas of expertise
+## Engineering Expertise
 
-| Mobile engineering | Backend engineering | Software engineering |
+| Mobile Engineering | Backend Engineering | Software Engineering |
 | :--- | :--- | :--- |
 | Android & iOS applications | RESTful API development | Application architecture |
 | Native platform integrations | Database design | Reliable system integrations |
@@ -26,28 +22,22 @@ I'm a software engineer specializing in mobile applications, backend systems, an
 | Multimedia & file management | E-commerce & logistics | Document and image processing |
 | Platform channels & native APIs | Web applications & services | Maintainable software design |
 
-## Technologies & tools
+## Technologies & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,swift,laravel,php,python,fastapi,js,html,css,tailwind,firebase,mysql,sqlite,git,github,androidstudio,postman,cloudflare&perline=7" alt="Flutter, Dart, Kotlin, Java, Swift, Laravel, PHP, Python, FastAPI, JavaScript, HTML, CSS, Tailwind CSS, Firebase, MySQL, SQLite, Git, GitHub, Android Studio, Postman, Cloudflare" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,swift,laravel,php,python,fastapi,js,html&amp;perline=11" alt="Flutter, Dart, Kotlin, Java, Swift, Laravel, PHP, Python, FastAPI, JavaScript, HTML" width="590" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=css,tailwind,firebase,mysql,sqlite,git,github,androidstudio,postman,cloudflare&amp;perline=10" alt="CSS, Tailwind CSS, Firebase, MySQL, SQLite, Git, GitHub, Android Studio, Postman, Cloudflare" width="537" />
 </p>
 
 ## Projects
 
-A selection of applications and business systems I have worked on, including projects in active development.
+<p align="center">
+  <img src="./projects.svg" alt="SF Player, ShipTrack, Daftarna, WidePay, Qadasko, NowSellak, Nexora, Matjarak" width="800" />
+</p>
 
-| Project | Work & focus |
-| :--- | :--- |
-| **SF Player** | Multimedia playback, file management, native media integrations, and device-to-device file sharing. |
-| **ShipTrack** | Shipment tracking, multi-account email integration, and local shipment records. |
-| **Daftarna** | Financial and accounting workflows, cash management, transactions, and reporting. |
-| **WidePay** | Mobile financial services and administrative workflows. |
-| **Qadasko** | Cross-border e-commerce, customer mobile applications, and backend services. |
-| **NowSellak** | Sales, purchasing, treasury, and general accounting platform. |
-| **Nexora** | Web-based image and document processing, media utilities, and asset management. |
-| **Matjarak** | E-commerce platform. |
-
-## GitHub activity
+## GitHub Activity
 
 The cards summarize public repository data. My GitHub contribution graph below reflects broader activity, including private contributions when visible.
 
@@ -69,5 +59,6 @@ The cards summarize public repository data. My GitHub contribution graph below r
 ---
 
 <div align="center">
+  <strong>SOFT ONE</strong><br />
   <a href="https://softone.cc">Website</a> · <a href="https://github.com/EngMohamedsadeq">GitHub</a>
 </div>
