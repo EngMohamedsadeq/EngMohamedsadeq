@@ -32,11 +32,11 @@ I'm a software developer working across mobile applications, backend systems, we
   <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,swift,laravel,php,python,fastapi,js,html,css,tailwind,firebase,mysql,sqlite,git,github,androidstudio,postman,cloudflare&perline=7" alt="Flutter, Dart, Kotlin, Java, Swift, Laravel, PHP, Python, FastAPI, JavaScript, HTML, CSS, Tailwind CSS, Firebase, MySQL, SQLite, Git, GitHub, Android Studio, Postman, Cloudflare" />
 </p>
 
-## Professional experience & projects
+## Projects & contributions
 
-A selection of applications and platforms I have worked on, including ongoing development. Private source code is not linked or disclosed.
+A selection of applications, systems, and existing software projects I have worked on, including ongoing development. My work includes application development, integration, maintenance, and enhancements to existing open-source libraries. The original libraries are credited to their respective authors and contributors.
 
-| Project | Focus |
+| Project | Work & focus |
 | :--- | :--- |
 | **SF Player** | Multimedia playback, file management, native media integrations, and device-to-device file sharing. |
 | **ShipTrack** | Shipment tracking, multi-account email integration, and local shipment records. |
@@ -47,17 +47,10 @@ A selection of applications and platforms I have worked on, including ongoing de
 | **NowSellak** | Sales, purchasing, treasury, and general accounting platform. |
 | **Nexora** | Web-based image and document processing, media utilities, and asset management. |
 | **MO7** | Browser extension for content extraction, media management, and structured data export. |
-
-## Open-source projects & packages
-
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| **video_player_packages** | Extended Flutter video playback with native equalizer, embedded subtitles, live streaming, DVR, and advanced playback controls. | [Repository](https://github.com/EngMohamedsadeq/video_player_packages) |
-| **pdf_utils_extended** | Cross-platform Flutter plugin for native PDF processing, compression, viewing, and manipulation on Android and iOS. | [Repository](https://github.com/EngMohamedsadeq/pdf_utils_extended) · [pub.dev](https://pub.dev/packages/pdf_utils_extended) |
-| **pdf2img** | PHP and Python web utility for converting PDF pages into images with automatic naming, optional OCR, and ZIP export. | [Repository](https://github.com/EngMohamedsadeq/pdf2img) |
-| **flutter_downloader** | Fork of the community Flutter plugin for background download tasks on Android and iOS. | [Repository](https://github.com/EngMohamedsadeq/flutter_downloader) |
-
-[View all public repositories →](https://github.com/EngMohamedsadeq?tab=repositories)
+| **Video Player Packages** | Enhancements to existing Flutter video player packages, including native equalizer, subtitle support, streaming, and advanced playback controls. |
+| **PDF Utils Extended** | Extensions and compatibility improvements to an existing Flutter PDF utilities library, including native PDF processing and viewing. |
+| **PDF2Img** | Work on a PHP and Python utility for PDF-to-image conversion, optional OCR, and ZIP export. |
+| **Flutter Downloader** | Work with a fork of the existing Flutter community background download plugin. |
 
 ## GitHub activity
 
