@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" alt="SOFT ONE — Mohammed Sadeq. | Software Engineer | Mobile &amp; Backend Developer | Building cross-platform mobile applications, reliable backend systems, and practical business platforms." width="960" />
+  <img src="https://raw.githubusercontent.com/EngMohamedsadeq/EngMohamedsadeq/671dac151eab6585c073930e8d8a8e3c5913c820/banner.svg" alt="SOFT ONE — Mohammed Sadeq. | Software Engineer | Mobile &amp; Backend Developer | Building cross-platform mobile applications, reliable backend systems, and practical business platforms." width="960" />
 </p>
 
 <p align="center">
