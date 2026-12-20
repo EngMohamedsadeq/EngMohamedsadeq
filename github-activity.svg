@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="375" viewBox="0 0 800 375" role="img" aria-labelledby="title description">
+<title id="title">GitHub Activity</title><desc id="description">1,377 visible contributions in the last year. Top language: Dart. Language percentages by bytes in public non-fork repositories.</desc>
+<rect x="1" y="1" width="798" height="373" rx="16" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="24" y="24" width="367" height="104" rx="12" fill="#F6F8FA" stroke="#D0D7DE"/>
+<rect x="409" y="24" width="367" height="104" rx="12" fill="#F6F8FA" stroke="#D0D7DE"/>
+<path d="M42 54h5l5-9 7 16 5-7h7" fill="none" stroke="#F5BA57" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="m427 48-7 7 7 7m14-14 7 7-7 7" fill="none" stroke="#F5BA57" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="60" font-size="19" fill="#57606A">Annual contributions</text>
+<text x="461" y="60" font-size="19" fill="#57606A">Top language</text>
+<text x="42" y="103" font-size="33" font-weight="700" fill="#946014">1,377</text>
+<text x="427" y="103" font-size="33" font-weight="700" fill="#946014">Dart</text>
+<text x="24" y="162" font-size="22" font-weight="700" fill="#24292F">Most Used Languages</text>
+<clipPath id="bar"><rect x="24" y="180" width="752" height="12" rx="6"/></clipPath>
+<g clip-path="url(#bar)"><rect x="24" y="180" width="752" height="12" fill="#D0D7DE"/><rect x="24.000" y="180" width="408.285" height="12" fill="#00B4AB"/><rect x="432.285" y="180" width="191.934" height="12" fill="#A97BFF"/><rect x="624.219" y="180" width="48.215" height="12" fill="#b07219"/><rect x="672.434" y="180" width="39.243" height="12" fill="#F05138"/><rect x="711.677" y="180" width="22.077" height="12" fill="#4F5D95"/><rect x="733.754" y="180" width="11.893" height="12" fill="#f34b7d"/><rect x="745.647" y="180" width="30.353" height="12" fill="#8B949E"/></g>
+<circle cx="33" cy="223" r="6" fill="#00B4AB"/><text x="47" y="229" font-size="19" fill="#24292F">Dart</text><text x="376" y="229" font-size="18" text-anchor="end" fill="#57606A">54.3%</text><circle cx="415" cy="223" r="6" fill="#A97BFF"/><text x="429" y="229" font-size="19" fill="#24292F">Kotlin</text><text x="758" y="229" font-size="18" text-anchor="end" fill="#57606A">25.5%</text><circle cx="33" cy="253" r="6" fill="#b07219"/><text x="47" y="259" font-size="19" fill="#24292F">Java</text><text x="376" y="259" font-size="18" text-anchor="end" fill="#57606A">6.4%</text><circle cx="415" cy="253" r="6" fill="#F05138"/><text x="429" y="259" font-size="19" fill="#24292F">Swift</text><text x="758" y="259" font-size="18" text-anchor="end" fill="#57606A">5.2%</text><circle cx="33" cy="283" r="6" fill="#4F5D95"/><text x="47" y="289" font-size="19" fill="#24292F">PHP</text><text x="376" y="289" font-size="18" text-anchor="end" fill="#57606A">2.9%</text><circle cx="415" cy="283" r="6" fill="#f34b7d"/><text x="429" y="289" font-size="19" fill="#24292F">C++</text><text x="758" y="289" font-size="18" text-anchor="end" fill="#57606A">1.6%</text><circle cx="33" cy="313" r="6" fill="#8B949E"/><text x="47" y="319" font-size="19" fill="#24292F">Other</text><text x="376" y="319" font-size="18" text-anchor="end" fill="#57606A">4.0%</text>
+<text x="24" y="354" font-size="15.5" fill="#57606A">Visible contributions · Languages from public non-fork repositories</text>
+</g></svg>
