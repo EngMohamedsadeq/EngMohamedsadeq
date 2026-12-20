@@ -12,15 +12,14 @@
 
 I'm a software engineer specializing in mobile applications, backend systems, and business platforms under the **Soft One** brand. I develop software solutions for financial and accounting workflows, e-commerce, and other business needs, with a focus on maintainable architecture, reliable integrations, performance, and user experience.
 
-## Engineering Expertise
+## Engineering Focus
 
-| Mobile Engineering | Backend Engineering | Software Engineering |
-| :--- | :--- | :--- |
-| Android & iOS applications | RESTful API development | Application architecture |
-| Native platform integrations | Database design | Reliable system integrations |
-| Cross-platform development | Financial & accounting systems | Performance optimization |
-| Multimedia & file management | E-commerce & logistics | Document and image processing |
-| Platform channels & native APIs | Web applications & services | Maintainable software design |
+- Mobile application development
+- Web and backend development
+- REST APIs and database integration
+- Clean and maintainable architecture
+- Performance and user experience
+- Deployment and application maintenance
 
 ## Technologies & Tools
 
