@@ -51,16 +51,6 @@ The cards summarize public repository data. My GitHub contribution graph below r
   </picture>
 </div>
 
-## Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EngMohamedsadeq/EngMohamedsadeq/snake-output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EngMohamedsadeq/EngMohamedsadeq/snake-output/github-snake.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/EngMohamedsadeq/EngMohamedsadeq/snake-output/github-snake.svg" alt="Animated GitHub contribution snake" />
-  </picture>
-</p>
-
 <p align="center">
   <a href="https://github.com/EngMohamedsadeq">View contributions and activity on GitHub</a>
 </p>
