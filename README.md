@@ -38,18 +38,13 @@ I'm a software engineer specializing in mobile applications, backend systems, an
 
 ## GitHub Activity
 
-The cards summarize public repository data. My GitHub contribution graph below reflects broader activity, including private contributions when visible.
-
-<div align="center">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EngMohamedsadeq&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;hide_rank=true" />
-    <img src="https://github-readme-stats.vercel.app/api?username=EngMohamedsadeq&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true" alt="GitHub statistics" height="165" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EngMohamedsadeq/EngMohamedsadeq/activity-output/github-activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EngMohamedsadeq/EngMohamedsadeq/activity-output/github-activity.svg" />
+    <img src="https://raw.githubusercontent.com/EngMohamedsadeq/EngMohamedsadeq/activity-output/github-activity.svg" width="800" alt="GitHub activity: visible annual contributions and language statistics from public non-fork repositories" />
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EngMohamedsadeq&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EngMohamedsadeq&amp;layout=compact&amp;hide_border=true" alt="Most used languages in public repositories" height="165" />
-  </picture>
-</div>
+</p>
 
 <p align="center">
   <a href="https://github.com/EngMohamedsadeq">View contributions and activity on GitHub</a>
