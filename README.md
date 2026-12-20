@@ -34,7 +34,7 @@ I'm a software engineer specializing in mobile applications, backend systems, an
 ## Projects
 
 <p align="center">
-  <img src="./projects.svg" alt="SF Player, ShipTrack, Daftarna, WidePay, Qadasko, NowSellak, Nexora, Matjarak" width="800" />
+  <img src="./projects.svg" alt="SF Player, ShipTrack, Daftarna, Soft One, Qadasko, NowSellak, Nexora, Matjarak" width="800" />
 </p>
 
 ## GitHub Activity
