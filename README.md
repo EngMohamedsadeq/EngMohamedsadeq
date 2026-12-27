@@ -14,12 +14,9 @@ I'm a software engineer specializing in mobile applications, backend systems, an
 
 ## Engineering Focus
 
-- Mobile application development
-- Web and backend development
-- REST APIs and database integration
-- Clean and maintainable architecture
-- Performance and user experience
-- Deployment and application maintenance
+<p align="center">
+  <img src="./engineering-focus.svg" alt="Mobile development, web and backend development, REST APIs and database integration, clean and maintainable architecture, performance and user experience, deployment and application maintenance" width="800" />
+</p>
 
 ## Technologies & Tools
 
@@ -30,10 +27,23 @@ I'm a software engineer specializing in mobile applications, backend systems, an
   <img src="https://skillicons.dev/icons?i=css,tailwind,firebase,mysql,sqlite,git,github,androidstudio,postman,cloudflare&amp;perline=10" alt="CSS, Tailwind CSS, Firebase, MySQL, SQLite, Git, GitHub, Android Studio, Postman, Cloudflare" width="537" />
 </p>
 
-## Projects
+## Open Source
+
+<p>
+  <strong><a href="https://github.com/EngMohamedsadeq/pdf_utils_extended">pdf_utils_extended</a></strong><br />
+  Flutter plugin for native PDF compression, editing, viewing and invoice generation on Android and iOS.
+</p>
+
+<p>
+  <a href="https://github.com/EngMohamedsadeq/pdf_utils_extended"><img src="https://img.shields.io/badge/GitHub-171717?style=flat-square&amp;logo=github&amp;logoColor=F5BA57" alt="Source code on GitHub" /></a>
+  <a href="https://pub.dev/packages/pdf_utils_extended"><img src="https://img.shields.io/badge/pub.dev-171717?style=flat-square&amp;logo=dart&amp;logoColor=F5BA57" alt="Package on pub.dev" /></a>
+  <img src="https://img.shields.io/badge/Flutter-171717?style=flat-square&amp;logo=flutter&amp;logoColor=F5BA57" alt="Flutter" />
+</p>
+
+## Portfolio
 
 <p align="center">
-  <img src="./projects.svg" alt="SF Player, ShipTrack, Daftarna, Soft One, Qadasko, NowSellak, Nexora, Matjarak" width="800" />
+  <a href="https://softone.cc"><img src="./softone-portfolio.svg" alt="Soft One — explore my applications, software products and digital solutions at softone.cc" width="800" /></a>
 </p>
 
 ## GitHub Activity
