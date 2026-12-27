@@ -31,15 +31,14 @@
 
 ## Open Source
 
-<p>
-  <strong><a href="https://github.com/EngMohamedsadeq/pdf_utils_extended">pdf_utils_extended</a></strong><br />
-  Flutter plugin for native PDF compression, editing, viewing and invoice generation on Android and iOS.
+<p align="center">
+  <a href="https://github.com/EngMohamedsadeq/pdf_utils_extended"><img src="./open-source.svg" alt="pdf_utils_extended — Flutter plugin for native PDF compression, editing, viewing and invoice generation on Android and iOS." width="800" /></a>
 </p>
 
-<p>
-  <a href="https://github.com/EngMohamedsadeq/pdf_utils_extended"><img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&amp;logo=github&amp;logoColor=60A5FA" alt="Source code on GitHub" /></a>
-  <a href="https://pub.dev/packages/pdf_utils_extended"><img src="https://img.shields.io/badge/pub.dev-0F172A?style=flat-square&amp;logo=dart&amp;logoColor=60A5FA" alt="Package on pub.dev" /></a>
-  <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&amp;logo=flutter&amp;logoColor=60A5FA" alt="Flutter" />
+<p align="center">
+  <a href="https://github.com/EngMohamedsadeq/pdf_utils_extended"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=60A5FA" alt="Source code on GitHub" /></a>
+  <a href="https://pub.dev/packages/pdf_utils_extended"><img src="https://img.shields.io/badge/pub.dev-0F172A?style=for-the-badge&amp;logo=dart&amp;logoColor=60A5FA" alt="Package on pub.dev" /></a>
+  <img src="https://img.shields.io/badge/Flutter-0F172A?style=for-the-badge&amp;logo=flutter&amp;logoColor=60A5FA" alt="Flutter" />
 </p>
 
 ## Portfolio

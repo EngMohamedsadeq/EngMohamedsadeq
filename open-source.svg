@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="118" viewBox="0 0 800 118" role="img" aria-labelledby="title desc">
+<title id="title">pdf_utils_extended</title><desc id="desc">Flutter plugin for native PDF compression, editing, viewing and invoice generation on Android and iOS.</desc>
+<style>.panel{fill:#F8FAFC;stroke:#CBD5E1}.icon-bg{fill:#DBEAFE}.icon{stroke:#2563EB}.name{fill:#0F172A}.detail{fill:#475569}.arrow{stroke:#2563EB}@media(prefers-color-scheme:dark){.panel{fill:#0F172A;stroke:#334155}.icon-bg{fill:#1E293B}.icon{stroke:#60A5FA}.name{fill:#F8FAFC}.detail{fill:#CBD5E1}.arrow{stroke:#60A5FA}}</style>
+<rect class="panel" x="1" y="1" width="798" height="116" rx="12"/>
+<rect class="icon-bg" x="22" y="24" width="68" height="68" rx="12"/>
+<g class="icon" transform="translate(38 40) scale(1.5)" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text class="name" x="112" y="43" font-size="22" font-weight="700">pdf_utils_extended</text>
+<text class="detail" x="112" y="70" font-size="16">Flutter plugin for native PDF compression, editing, viewing and</text>
+<text class="detail" x="112" y="91" font-size="16">invoice generation on Android and iOS.</text></g>
+<g class="arrow" transform="translate(749 28)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15 15 4M6 4h9v9"/></g></svg>
