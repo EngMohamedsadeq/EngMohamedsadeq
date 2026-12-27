@@ -10,7 +10,9 @@
 
 ## About me
 
-I'm a software engineer specializing in mobile applications, backend systems, and business platforms under the **Soft One** brand. I develop software solutions for financial and accounting workflows, e-commerce, and other business needs, with a focus on maintainable architecture, reliable integrations, performance, and user experience.
+<p align="center">
+  <img src="./about-me.svg" alt="I'm a software engineer specializing in mobile applications, backend systems, and business platforms under the Soft One brand. I develop software solutions for financial and accounting workflows, e-commerce, and other business needs, with a focus on maintainable architecture, reliable integrations, performance, and user experience." width="800" />
+</p>
 
 ## Engineering Focus
 

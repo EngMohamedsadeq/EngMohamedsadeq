@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="168" viewBox="0 0 800 168" role="img" aria-labelledby="title desc">
+<title id="title">About me</title><desc id="desc">I'm a software engineer specializing in mobile applications, backend systems, and business platforms under the Soft One brand. I develop software solutions for financial and accounting workflows, e-commerce, and other business needs, with a focus on maintainable architecture, reliable integrations, performance, and user experience.</desc>
+<style>.panel{fill:#F8FAFC}.accent{fill:#2563EB}.icon{stroke:#2563EB}.body{fill:#0F172A}@media(prefers-color-scheme:dark){.panel{fill:#0F172A}.accent{fill:#60A5FA}.icon{stroke:#60A5FA}.body{fill:#F8FAFC}}</style>
+<rect class="panel" width="800" height="168" rx="10"/>
+<rect class="accent" x="0" y="0" width="4" height="168" rx="2"/>
+<g class="icon" transform="translate(24 14)" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="9" r="3"/><path d="M5.4 19a7.5 7.5 0 0 1 13.2 0"/></g>
+<g class="body" font-family="Arial, Helvetica, sans-serif" font-size="16">
+<text x="24" y="58">I'm a software engineer specializing in mobile applications, backend systems, and business</text>
+<text x="24" y="83">platforms under the <tspan font-weight="700">Soft One</tspan> brand. I develop software solutions for financial and accounting</text>
+<text x="24" y="108">workflows, e-commerce, and other business needs, with a focus on maintainable architecture,</text>
+<text x="24" y="133">reliable integrations, performance, and user experience.</text>
+</g></svg>
