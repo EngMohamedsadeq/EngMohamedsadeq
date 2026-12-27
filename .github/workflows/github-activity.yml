@@ -88,8 +88,8 @@ jobs:
           
           def render(dark):
               bg, card, border, text, muted, accent = (
-                  ("#171717", "#202020", "#363636", "#F5F5F5", "#B9B9B9", "#F5BA57")
-                  if dark else ("#FFFFFF", "#F6F8FA", "#D0D7DE", "#24292F", "#57606A", "#946014")
+                  ("#0F172A", "#1E293B", "#334155", "#F8FAFC", "#CBD5E1", "#60A5FA")
+                  if dark else ("#FFFFFF", "#F8FAFC", "#CBD5E1", "#0F172A", "#475569", "#2563EB")
               )
               dotbar = []
               legend = []
@@ -116,8 +116,8 @@ jobs:
           <g font-family="Arial, Helvetica, sans-serif">
           <rect x="24" y="24" width="367" height="104" rx="12" fill="{card}" stroke="{border}"/>
           <rect x="409" y="24" width="367" height="104" rx="12" fill="{card}" stroke="{border}"/>
-          <path d="M42 54h5l5-9 7 16 5-7h7" fill="none" stroke="#F5BA57" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="m427 48-7 7 7 7m14-14 7 7-7 7" fill="none" stroke="#F5BA57" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M42 54h5l5-9 7 16 5-7h7" fill="none" stroke="{accent}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="m427 48-7 7 7 7m14-14 7 7-7 7" fill="none" stroke="{accent}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
           <text x="84" y="60" font-size="19" fill="{muted}">Annual contributions</text>
           <text x="461" y="60" font-size="19" fill="{muted}">Top language</text>
           <text x="42" y="103" font-size="33" font-weight="700" fill="{accent}">{count:,}</text>

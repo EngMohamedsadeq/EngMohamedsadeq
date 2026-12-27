@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/EngMohamedsadeq/EngMohamedsadeq/671dac151eab6585c073930e8d8a8e3c5913c820/banner.svg" alt="SOFT ONE — Mohammed Sadeq. | Software Engineer | Mobile &amp; Backend Developer | Building cross-platform mobile applications, reliable backend systems, and practical business platforms." width="960" />
+  <img src="./banner.svg" alt="SOFT ONE — Mohammed Sadeq. | Software Engineer | Mobile &amp; Backend Developer | Building cross-platform mobile applications, reliable backend systems, and practical business platforms." width="960" />
 </p>
 
 <p align="center">
-  <a href="https://softone.cc"><img src="https://img.shields.io/badge/Website-171717?style=flat-square&amp;logo=googlechrome&amp;logoColor=F5BA57" alt="Website" /></a>
-  <a href="https://github.com/EngMohamedsadeq"><img src="https://img.shields.io/badge/GitHub-171717?style=flat-square&amp;logo=github&amp;logoColor=F5BA57" alt="GitHub" /></a>
-  <a href="https://github.com/EngMohamedsadeq?tab=repositories"><img src="https://img.shields.io/badge/Repositories-171717?style=flat-square&amp;logo=git&amp;logoColor=F5BA57" alt="Repositories" /></a>
+  <a href="https://softone.cc"><img src="https://img.shields.io/badge/Website-0F172A?style=flat-square&amp;logo=googlechrome&amp;logoColor=60A5FA" alt="Website" /></a>
+  <a href="https://github.com/EngMohamedsadeq"><img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&amp;logo=github&amp;logoColor=60A5FA" alt="GitHub" /></a>
+  <a href="https://github.com/EngMohamedsadeq?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0F172A?style=flat-square&amp;logo=git&amp;logoColor=60A5FA" alt="Repositories" /></a>
 </p>
 
 ## About me
@@ -35,9 +35,9 @@ I'm a software engineer specializing in mobile applications, backend systems, an
 </p>
 
 <p>
-  <a href="https://github.com/EngMohamedsadeq/pdf_utils_extended"><img src="https://img.shields.io/badge/GitHub-171717?style=flat-square&amp;logo=github&amp;logoColor=F5BA57" alt="Source code on GitHub" /></a>
-  <a href="https://pub.dev/packages/pdf_utils_extended"><img src="https://img.shields.io/badge/pub.dev-171717?style=flat-square&amp;logo=dart&amp;logoColor=F5BA57" alt="Package on pub.dev" /></a>
-  <img src="https://img.shields.io/badge/Flutter-171717?style=flat-square&amp;logo=flutter&amp;logoColor=F5BA57" alt="Flutter" />
+  <a href="https://github.com/EngMohamedsadeq/pdf_utils_extended"><img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&amp;logo=github&amp;logoColor=60A5FA" alt="Source code on GitHub" /></a>
+  <a href="https://pub.dev/packages/pdf_utils_extended"><img src="https://img.shields.io/badge/pub.dev-0F172A?style=flat-square&amp;logo=dart&amp;logoColor=60A5FA" alt="Package on pub.dev" /></a>
+  <img src="https://img.shields.io/badge/Flutter-0F172A?style=flat-square&amp;logo=flutter&amp;logoColor=60A5FA" alt="Flutter" />
 </p>
 
 ## Portfolio
